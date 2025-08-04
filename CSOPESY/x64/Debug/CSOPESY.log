@@ -1,0 +1,26 @@
+﻿  Main.cpp
+C:\Users\jirol\Downloads\CSOPESYMO2_GUIDEold\CSOPESY-round_robin\Memory.h(31,23): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+C:\Users\jirol\Downloads\CSOPESYMO2_GUIDEold\CSOPESY-round_robin\Memory.h(65,21): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+C:\Users\jirol\Downloads\CSOPESYMO2_GUIDEold\CSOPESY-round_robin\Memory.h(79,24): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+C:\Users\jirol\Downloads\CSOPESYMO2_GUIDEold\CSOPESY-round_robin\Scheduler.h(109,49): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+C:\Users\jirol\Downloads\CSOPESYMO2_GUIDEold\CSOPESY-round_robin\Scheduler.h(109,40): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+C:\Users\jirol\Downloads\CSOPESYMO2_GUIDEold\CSOPESY-round_robin\Scheduler.h(383,51): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+C:\Users\jirol\Downloads\CSOPESYMO2_GUIDEold\CSOPESY-round_robin\Scheduler.h(403,37): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+C:\Users\jirol\Downloads\CSOPESYMO2_GUIDEold\CSOPESY-round_robin\Scheduler.h(432,99): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Main.cpp')
+  
+  CSOPESY.vcxproj -> C:\Users\jirol\Downloads\CSOPESYMO2_GUIDEold\CSOPESY-round_robin\x64\Debug\CSOPESY.exe
